@@ -228,6 +228,7 @@ The model-intrinsic approaches include unlearning methods designed for a specifi
 | [Machine Unlearning using Forgetting Neural Networks](https://arxiv.org/abs/2410.22374) | 2026 | Hatua et al. | _ICAART_ | FNN | - | Architecture-based |
 | [Secure Forgetting: A Framework for Privacy-Driven Unlearning in Large Language Model (LLM)-Based Agents](https://arxiv.org/abs/2604.00430) | 2026 | Ye et al. | _arXiv_ | - | - | LLM Agents |
 | [Beyond Forgetting: Machine Unlearning Elicits Controllable Side Behaviors and Capabilities](https://arxiv.org/abs/2601.21702) | 2026 | Dang et al. | _arXiv_ | - | - | LLM |
+| [Randomized Antipodal Search Done Right for Data Pareto Improvement of LLM Unlearning](https://arxiv.org/abs/2604.16591) | 2026 | Liu et al. | _ICLR_ | - | - | LLM, Data Selection |
 | [SineProject: Machine Unlearning for Stable Vision Language Alignment](https://arxiv.org/abs/2511.18444) | 2025 | Garg et al. | _arXiv_ | MLLM | - | Multimodal Unlearning |
 | [Stable Forgetting: Bounded Parameter-Efficient Unlearning in LLMs](https://arxiv.org/abs/2509.24166) | 2025 | Garg et al. | _arXiv_ | LLM | - | Parameter-Efficient Unlearning |
 | [Alternate Preference Optimization for Unlearning Factual Knowledge in Large Language Models](https://aclanthology.org/2025.coling-main.252/) | 2025 | Mekala et al. | _COLING_ | AltPO | [[Code]](https://github.com/molereddy/Alternate-Preference-Optimization) | LLM |
@@ -243,6 +244,8 @@ The model-intrinsic approaches include unlearning methods designed for a specifi
 | [Improving Fisher Information Estimation and Efficiency for LoRA-based LLM Unlearning](https://arxiv.org/abs/2508.21300) | 2025 | Kim et al. | _COLM_ | VILA | - | LLM, Parameter-Efficient |
 | [When Forgetting Builds Reliability: LLM Unlearning for Reliable Hardware Code Generation](https://arxiv.org/abs/2512.05341) | 2025 | Liang et al. | _arXiv_ | - | - | LLM |
 | [Forgetting-MarI: LLM Unlearning via Marginal Information Regularization](https://arxiv.org/abs/2511.11914) | 2025 | Xu et al. | _arXiv_ | Forgetting-MarI | - | LLM |
+| [RapidUn: Influence-Driven Parameter Reweighting for Efficient Large Language Model Unlearning](https://arxiv.org/abs/2512.04457) | 2025 | Zhao et al. | _arXiv_ | RapidUn | [[Code]](https://github.com/eyerf/RapidUn) | LLM, Data Influence |
+| [Online Gradient Boosting Decision Tree: In-Place Updates for Efficient Adding/Deleting Data](https://arxiv.org/abs/2502.01634) | 2025 | Lin et al. | _arXiv_ | GBDT | [[Code]](https://github.com/huawei-lin/InplaceOnlineGBDT) | Tree-based Models |
 | [An Adversarial Perspective on Machine Unlearning for AI Safety](https://arxiv.org/abs/2409.18025) | 2024 | Łucki et al. | _TMLR_ | - | - | LLM, Adversarial |
 | [Machine Unlearning for Image-to-Image Generative Models](https://openreview.net/forum?id=9hjVoPWPnh) | 2024 | Li et al. | _ICLR_ | - | [[Code]](https://github.com/jpmorganchase/l2l-generator-unlearning) | Generative Models |
 | [Defensive Unlearning with Adversarial Training for Robust Concept Erasure in Diffusion Models](https://arxiv.org/abs/2405.15234) | 2024 | Zhang et al. | _arXiv_ | AdvUnlearn | [[Code]](https://github.com/OPTML-Group/AdvUnlearn) | Generative Models, Diffusion Models |
@@ -261,6 +264,7 @@ The model-intrinsic approaches include unlearning methods designed for a specifi
 | [FAST: Feature Aware Similarity Thresholding for Weak Unlearning in Black-Box Generative Models](https://arxiv.org/abs/2312.14895) | 2023 | Panda and AP | _arXiv_ | FAST | [[Code]](https://github.com/Subhodip123/weak-unlearning-gan) | GAN |
 | [Unlearn What You Want to Forget: Efficient Unlearning for LLMs](https://aclanthology.org/2023.emnlp-main.738/) | 2023 | Chen & Yang | _EMNLP_ | EUL | [[Code]](https://github.com/SALT-NLP/Efficient_Unlearning/) | LLM |
 | [DeltaBoost: Gradient Boosting Decision Trees with Efficient Machine Unlearning](https://dl.acm.org/doi/10.1145/3589313) | 2023 | Wu et al. | _SIGMOD_ | DeltaBoost | [[Code]](https://github.com/Xtra-Computing/DeltaBoost) | Tree-based Models  |
+| [Machine Unlearning in Gradient Boosting Decision Trees](https://dl.acm.org/doi/10.1145/3580305.3599420) | 2023 | Lin et al. | _KDD_ | GBDT | [[Code]](https://github.com/huawei-lin/GBDT_unlearning) | Tree-based Models |
 | [Federated Unlearning for On-Device Recommendation](https://dl.acm.org/doi/abs/10.1145/3539597.3570463) | 2023 | Yuan et al. | _WSDM_ | FRU | - | Federated Unlearning, Recommendation Systems |
 | [Fast-NTK: Parameter-Efficient Unlearning for Large-Scale Models](https://arxiv.org/abs/2312.14923) | 2023 | Li et al. | _arXiv_ | Fast-NTK | - | CNN model |
 | [Certified Minimax Unlearning with Generalization Rates and Deletion Capacity](https://arxiv.org/abs/2312.10336) | 2023 | Liu et al. | _NeurIPS_ | - | - | Minimax model |
